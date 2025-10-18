@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevTech Academy - Gerenciamento de Alunos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Gerenciamento de Alunos - DevTech Academy</h1>
+
+    <form id="student-form">
+        <input type="hidden" id="student-id">
+        <input type="text" id="name" placeholder="Nome do Aluno" required>
+        <input type="number" id="age" placeholder="Idade" required>
+        <select id="course" required>
+            <option value="">Selecione o Curso</option>
+            <option value="JavaScript">JavaScript</option>
+            <option value="Python">Python</option>
+            <option value="Java">Java</option>
+        </select>
+        <input type="number" id="final-grade" placeholder="Nota Final" step="0.1" min="0" max="10" required>
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <h2>Alunos Cadastrados</h2>
+    <table id="student-table">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Idade</th>
+                <th>Curso</th>
+                <th>Nota Final</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            </tbody>
+    </table>
+
+</table>
+
+    <div id="reports-section">
+        <h2>Relatórios</h2>
+        <button id="btn-approved">Listar Aprovados</button>
+        <button id="btn-avg-grade">Média das Notas</button>
+        <button id="btn-avg-age">Média das Idades</button>
+        <button id="btn-sort-name">Nomes em Ordem Alfabética</button>
+        <button id="btn-count-course">Alunos por Curso</button>
+        
+        <div id="report-output">
+            </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
+    <script src="script.js"></script>
+</body>
+</html>
